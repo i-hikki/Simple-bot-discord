@@ -43,6 +43,7 @@ client.once(Events.ClientReady, async (bot) => {
   } catch (err) {
     console.error("❌ | Gagal register:", err.message);
   }
+});
 
 // =============================
 // Interaction Handler
